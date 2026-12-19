@@ -1,1 +1,1 @@
-app for kids
+app for kids that helps them learn.
